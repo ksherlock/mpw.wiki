@@ -3,3 +3,4 @@
 It achieves this by performing a minimal emulation of the Classic MacOS Toolbox API used by MPW, and emulating the CPU.
 
 - [Getting Started](Getting-Started)
+- [Building a Classic MacOS app](Building-a-Classic-MacOS-app)
