@@ -1,3 +1,4 @@
+- Build the `mpw` tool in this repository according to the instructions in the [Readme.md](https://github.com/ksherlock/mpw#readme)
 - Get a copy of MPW for classic MacOS ([see Wiki page](Acquiring-MPW)).
 - Create a folder `~/mpw`.
 - Copy the files from the `verbatim` folder in this repository into it (so you have e.g. a `~/mpw/Environment.text` file, not `~/mpw/verbatim/Environment.text`).
