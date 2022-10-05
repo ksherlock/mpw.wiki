@@ -76,7 +76,7 @@ SOURCES=SillyBalls.c
 OBJECTS=$(SOURCES:%.c=obj/%.68k.o)
 PPC_OBJECTS=$(SOURCES:%.c=obj/%.ppc.o)
 
-RFILES=SillyBalls.r Size.r
+RFILES=SillyBalls.r
 EXECUTABLE=SillyBalls
 
 all: prepass bin/$(EXECUTABLE).ppc bin/$(EXECUTABLE).68k
