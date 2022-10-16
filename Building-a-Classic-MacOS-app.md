@@ -44,8 +44,8 @@ resource 'SIZE' (-1) {
 ## Create the Makefile for building this app
 
 ```
-# This should point to wherever you've built the 'mpw' tool from this repository:
-MPW=~/Programming/mpw/build/bin/mpw
+# This should point to wherever you've installed the 'mpw' tool from this repository:
+MPW=/usr/local/bin/mpw
 
 RINCLUDES=~/mpw/Interfaces/RIncludes
 
