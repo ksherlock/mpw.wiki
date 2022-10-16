@@ -11,4 +11,4 @@
   - [MrC](MrC)
   - [Classic MacOS Documentation](Classic-MacOS-Documentation)
   - [Symantec Far Model CODE Resources](https://github.com/ksherlock/mpw/wiki/Symantec-Far-Model-CODE-Resources)
-  - [Technical Note PT37: Using MPW for Non-Macintosh 68000 Systems](Technical-Note-PT37:-Using-MPW-for-Non-Macintosh-68000-Systems)
+  - [Technical Note PT37: Using MPW for Non-Macintosh 68000 Systems](Technical-Note-PT37%3a-Using-MPW-for-Non-Macintosh-68000-Systems)
